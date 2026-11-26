@@ -1,0 +1,1 @@
+Откройте эту папку в Android Studio. Используйте JDK 17, Android SDK 35 и Gradle 8.9. Дождитесь синхронизации. Выберите Build > Generate App Bundles or APKs > Generate APKs (или Build APK(s)). Файл: app/build/outputs/apk/debug/app-debug.apk. Интернет необходим для погоды. Сборка и запуск в Android не проверены.
